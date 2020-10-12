@@ -1,4 +1,4 @@
-Two short talks, about 20 minutes each. Registration to become our speakers above 👆
+Two short talks, about 20 minutes each. 
 
 If you're not sure what topics to talk about, here are some suggestions:
 
