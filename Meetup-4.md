@@ -1,0 +1,6 @@
+- Meetup https://www.meetup.com/saigon-rb/events/271642096/
+- Presentation: (updating)
+- March 9, 2020
+- Location: WeWork Lim Tower 3
+- Sponsor: NimbleHQ
+- Recording: (Updating)
