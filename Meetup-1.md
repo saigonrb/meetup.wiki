@@ -4,3 +4,4 @@ https://www.meetup.com/saigon-rb/events/271641938/
 - Time: August 4, 2020
 - Location: WeWork Lim Tower 3
 - Sponsor: NimbleHQ
+- Recording: https://www.youtube.com/watch?v=00h_EFkd6Mw
