@@ -2,5 +2,4 @@
 - Presentation: (updating)
 - December 1, 2020
 - Location: WeWork Lim Tower 3
-- Sponsor: NimbleHQ
 - Recording: https://www.youtube.com/playlist?list=PLYhcGZShN6TzqWWQ4U7iufQfXyA1v_PX1
