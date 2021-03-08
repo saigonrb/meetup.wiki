@@ -3,3 +3,4 @@
 - October 6, 2020
 - Location: WeWork Lim Tower 3
 - Sponsor: NimbleHQ, Raksul
+- Recording: https://www.youtube.com/watch?v=6iMtXRd00lc&ab_channel=saigon-rb
